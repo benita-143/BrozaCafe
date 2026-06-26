@@ -1,0 +1,30 @@
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  color: #6f4e37;
+}
+
+.hero h2 {
+  color: #ff8c42;
+  margin: 15px 0;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 28px;
+  border: none;
+  background: #6f4e37;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
